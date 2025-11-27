@@ -1,4 +1,34 @@
 <resources>
     <string name="app_name">topPlaygroundCompose</string>
     <string name="hello">Привет</string>
+    <string name="public_matches_title">Последние матчи</string>
+    <string name="action_refresh">Обновить</string>
+    <string name="action_saved_matches">Сохранённые матчи</string>
+    <string name="action_retry">Повторить</string>
+    <string name="match_details_title">Информация о матче</string>
+    <string name="action_back">Назад</string>
+    <string name="action_save_match">Сохранить матч</string>
+    <string name="match_duration">Длительность</string>
+    <string name="match_start_time">Начало матча</string>
+    <string name="match_league">Лига</string>
+    <string name="match_avg_mmr">Средний MMR</string>
+    <string name="match_game_mode">Игровой режим</string>
+    <string name="match_lobby_type">Тип лобби</string>
+    <string name="match_replay">Повтор</string>
+    <string name="match_saved_hint">Матч сохранён локально.</string>
+    <string name="match_unsaved_hint">Вы можете сохранить матч для офлайн-доступа.</string>
+    <string name="saved_matches_title">Сохранённые матчи</string>
+    <string name="action_delete">Удалить</string>
+    <string name="saved_matches_empty">Пока нет сохранённых матчей</string>
+    <string name="error_public_matches_load">Не удалось загрузить список матчей</string>
+    <string name="error_match_detail_load">Не удалось загрузить матч</string>
+    <string name="team_radiant_default">Radiant</string>
+    <string name="team_dire_default">Dire</string>
+    <string name="value_placeholder">—</string>
+    <string name="duration_placeholder">--:--</string>
+    <string name="score_placeholder">-</string>
+    <string name="text_separator"> • </string>
+    <string name="match_result_radiant">Победа Radiant</string>
+    <string name="match_result_dire">Победа Dire</string>
+    <string name="match_result_unknown">Результат неизвестен</string>
 </resources>
