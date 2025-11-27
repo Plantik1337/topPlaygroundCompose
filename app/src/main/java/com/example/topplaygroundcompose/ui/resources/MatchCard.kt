@@ -1,4 +1,4 @@
-package com.example.topplaygroundcompose.ui.components
+package com.example.topplaygroundcompose.ui.resources
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement

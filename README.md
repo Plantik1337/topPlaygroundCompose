@@ -16,9 +16,19 @@
 - **Data:** Retrofit + OkHttp + Moshi, Room.
 - **Архитектура:** MVVM + разделение на data/domain/ui слои.
 
+## Минимальные сситемные требования
+- **OS:** Android 5.0+ (API 21).
+- **RAM:** 1Gb.
+- **CPU:** 1x ARMv7 / ARM64.
+- **Хранилище:** 200 Mb.
+- **Экран:** 720p.
+
 ## Запуск
 1. Установите Android Studio Ladybug или новее.
 2. Синхронизируйте проект (`File > Sync Project with Gradle Files`).
 3. Соберите и запустите `app` (`Run > Run 'app'`).
+
+## Скриншоты
+![alt text](image.png) ![alt text](image-1.png)
 
 Интернет-разрешение уже добавлено в `AndroidManifest.xml`, дополнительных API ключей не требуется.

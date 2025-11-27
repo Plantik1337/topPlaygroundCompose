@@ -30,7 +30,7 @@ import com.example.topplaygroundcompose.R
 import com.example.topplaygroundcompose.ui.common.formatDuration
 import com.example.topplaygroundcompose.ui.common.formatScore
 import com.example.topplaygroundcompose.ui.common.formatStartTime
-import com.example.topplaygroundcompose.ui.components.MatchCard
+import com.example.topplaygroundcompose.ui.resources.MatchCard
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
