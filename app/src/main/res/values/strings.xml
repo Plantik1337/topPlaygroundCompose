@@ -1,4 +1,15 @@
 <resources>
-    <string name="app_name">topPlaygroundCompose</string>
-    <string name="hello">Привет</string>
+    <string name="app_name">Music Search</string>
+    <string name="search">Поиск</string>
+    <string name="search_hint">Введите название трека</string>
+    <string name="api_token">API Token</string>
+    <string name="saved_songs">Сохранённые треки</string>
+    <string name="no_results">Треки не найдены</string>
+    <string name="no_saved_songs">Нет сохранённых треков</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="share">Поделиться</string>
+    <string name="back">Назад</string>
+    <string name="close">Закрыть</string>
+    <string name="unknown_error">Неизвестная ошибка</string>
 </resources>
